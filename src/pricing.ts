@@ -19,7 +19,7 @@ export function totalQuantity(items: readonly LineItem[]): number {
 }
 
 export function qualifiesForBulkDiscount(items: readonly LineItem[]): boolean {
-  return totalQuantity(items) > BULK_THRESHOLD;
+  return totalQuantity(items) >= BULK_THRESHOLD;
 }
 
 export function totalCents(items: readonly LineItem[]): number {
